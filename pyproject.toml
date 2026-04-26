@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "punytest"
+version = "0.1.0"
+description = "pytest helpers for PunyInform interactive fiction projects"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "IkeC" }
+]
+license = { file = "LICENSE" }
+dependencies = [
+  "pytest>=7.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["punytest*"]
