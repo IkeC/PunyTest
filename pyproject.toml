@@ -3,8 +3,8 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "punytest"
-version = "0.1.0"
+name = "PunyTest"
+version = "0.2.0"
 description = "pytest helpers for PunyInform interactive fiction projects"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -17,4 +17,4 @@ dependencies = [
 ]
 
 [tool.setuptools.packages.find]
-include = ["punytest*"]
+include = ["PunyTest*"]
